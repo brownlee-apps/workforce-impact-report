@@ -469,6 +469,7 @@ body.past>.mast,body.past>main,body.past>.foot,body.past>.skip{display:none}
 .creds div{display:flex;align-items:center;gap:10px}
 .creds i{height:32px;background:var(--maroon);transform-origin:left;flex:none}
 .creds li:first-child i{background:var(--gold);box-shadow:inset 0 0 0 3px var(--maroon)}
+@media(max-width:1100px){.creds.fund li{grid-template-columns:minmax(0,1fr)}.creds.fund span{text-align:left}}
 .creds b{font:900 1.6rem/1 var(--disp);color:var(--ink)}
 .motion .grow:not(.go) i{transform:scaleX(0)}
 .motion .grow.go i{animation:wide .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*.07s)}
